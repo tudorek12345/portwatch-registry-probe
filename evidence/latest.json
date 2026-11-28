@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-28T11:38:41Z",
+  "checked_at": "2026-11-28T19:56:42Z",
   "live": {
     "ok": true,
     "requested_url": "https://portwatch-vi.xyz/data/tracker.json",
     "status": 200,
     "final_url": "https://portwatch-vi.xyz/data/tracker.json",
     "content_type": "application/json",
-    "bytes": 328208,
-    "sha256": "233af63723fb49a56ccd34a5e67eb8510c6bf359b3b509854d97c216586923dc",
-    "updated": "2026-11-28T10:02:26.708Z",
+    "bytes": 333570,
+    "sha256": "fa9d272b9faf9f3b170951123de7919e467d5908b09217e27423dde409087da8",
+    "updated": "2026-11-28T19:06:56.939Z",
     "error": null,
-    "checked_at": "2026-11-28T11:38:41Z"
+    "checked_at": "2026-11-28T19:56:42Z"
   },
   "github_source": {
     "ok": true,
@@ -19,11 +19,11 @@
     "status": 200,
     "final_url": "https://raw.githubusercontent.com/4lwayz/portwatch-vi/main/data/tracker.json",
     "content_type": "text/plain; charset=utf-8",
-    "bytes": 328208,
-    "sha256": "233af63723fb49a56ccd34a5e67eb8510c6bf359b3b509854d97c216586923dc",
-    "updated": "2026-11-28T10:02:26.708Z",
+    "bytes": 333570,
+    "sha256": "fa9d272b9faf9f3b170951123de7919e467d5908b09217e27423dde409087da8",
+    "updated": "2026-11-28T19:06:56.939Z",
     "error": null,
-    "checked_at": "2026-11-28T11:38:41Z"
+    "checked_at": "2026-11-28T19:56:42Z"
   },
   "byte_identical": true,
   "matches_current_source": true,
@@ -31,6 +31,6 @@
   "github_source_matches": [],
   "runner": {
     "kind": "github_actions",
-    "run_url": "https://github.com/tudorek12345/portwatch-registry-probe/actions/runs/46140843432"
+    "run_url": "https://github.com/tudorek12345/portwatch-registry-probe/actions/runs/46183763865"
   }
 }
