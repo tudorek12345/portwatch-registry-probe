@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T16:29:31Z",
+  "checked_at": "2026-12-10T06:48:59Z",
   "live": {
     "ok": false,
     "requested_url": "https://portwatch-vi.xyz/data/tracker.json",
     "status": 200,
     "final_url": "https://portwatch-vi.xyz/data/tracker.json",
     "content_type": "application/json",
-    "bytes": 191886,
-    "sha256": "2fbc45bbce8aadcbebc046d46ca1aaab69f38a91969170c55b5d084f8b6a805f",
+    "bytes": 193090,
+    "sha256": "f5e70366de04326be3feff19b921e5d56777c7e56ebb781a89b1232b242e953c",
     "updated": null,
     "error": "ValueError: Missing or invalid registry array: ignored",
-    "checked_at": "2026-12-09T16:29:30Z"
+    "checked_at": "2026-12-10T06:48:59Z"
   },
   "github_source": {
     "ok": true,
@@ -19,11 +19,11 @@
     "status": 200,
     "final_url": "https://raw.githubusercontent.com/4lwayz/portwatch-vi/main/data/tracker.json",
     "content_type": "text/plain; charset=utf-8",
-    "bytes": 439788,
-    "sha256": "797fe776b8ea0ffa01f3de63155b82c16f526ad21aecab28ae50da01374d1ea0",
-    "updated": "2026-12-09T13:56:28.815Z",
+    "bytes": 443592,
+    "sha256": "0cfcea10ea53007b93d6ddfc73569a0a48470c9d33af893198c0d22d11d21ea9",
+    "updated": "2026-12-10T05:00:22.140Z",
     "error": null,
-    "checked_at": "2026-12-09T16:29:31Z"
+    "checked_at": "2026-12-10T06:48:59Z"
   },
   "byte_identical": null,
   "matches_current_source": false,
@@ -31,6 +31,6 @@
   "github_source_matches": [],
   "runner": {
     "kind": "github_actions",
-    "run_url": "https://github.com/tudorek12345/portwatch-registry-probe/actions/runs/48349662927"
+    "run_url": "https://github.com/tudorek12345/portwatch-registry-probe/actions/runs/48490406740"
   }
 }
